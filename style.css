@@ -1,0 +1,45 @@
+*{
+    padding: 10px;
+    margin: 5px;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: sans-serif;
+    color: inherit;
+    list-style: none;
+    
+}
+body{
+    background-color: rgb(146, 41, 21);
+}
+h1{
+    text-align: center;
+    background-color: aqua;
+    padding: 0.5px ;
+}
+.body{
+    background-color: bisque;
+    
+}
+.card{
+   width: 30%;
+   background-color: rgb(255, 255, 255);
+   text-align: center;
+   border-radius: 20px;
+   border: 2px  black solid;
+}
+img{
+    width: 200px;
+}
+button{
+    background-color: black;
+    color: aliceblue;
+    border-radius: 20px;
+    font-size: 500;
+}
+.card-titel{
+    font-weight: 700;
+    font-size: 24px;
+    text-align: center;
+ 
+
+}
